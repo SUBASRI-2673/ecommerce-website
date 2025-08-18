@@ -1,0 +1,16 @@
+.work-in-progress-ctx {
+  .logo {
+    background-image: url("../images/programming.svg");
+    background-size: contain;
+    height: 500px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    margin: 50px 0;
+  }
+
+  .message {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 300;
+  }
+}

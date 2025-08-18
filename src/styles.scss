@@ -1,0 +1,105 @@
+// @use "variables";
+
+body {
+  overflow: auto;
+
+  #root {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .validation-messages {
+    padding: 2px 5px;
+    font-size: 12px;
+    height: 24px;
+    position: relative;
+
+    .error-message {
+      color: red;
+      position: absolute;
+    }
+
+    .warning-message {
+      color: blue;
+      position: absolute;
+    }
+  }
+
+  .app-tool-title {
+    font-family: Domine, serif;
+    font-size: 40px;
+    line-height: 40px;
+    padding: 20px;
+    color: #3d4d65;
+    border-bottom: 3px solid #3d4d65;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+
+    &__content {
+      flex: 1;
+      display: flex;
+      flex-direction: row;
+
+      .logo {
+        min-width: 200px;
+        display: flex;
+        align-items: center;
+      }
+    }
+
+    &__actions {
+      flex: 0;
+      display: flex;
+      align-items: center;
+
+      .button {
+        min-width: 150px;
+      }
+    }
+  }
+
+  .drop-zone {
+    height: 125px;
+    border: 1px dashed #dededf;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+
+  table {
+    td, th {
+      font-size: 12px;
+    }
+  }
+
+  .ui.table thead th {
+    background: teal;
+    color: white;
+  }
+
+  .browse-link {
+    color: #4183c4;
+    cursor: pointer;
+  }
+
+  .loader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.5;
+  }
+}
+.error {
+  color: red;
+}
+

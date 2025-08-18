@@ -1,0 +1,11 @@
+export const AppStoreType = Symbol.for("AppStore");
+export const ConfigurationStoreType = Symbol.for("ConfigurationStore");
+export const DocScoreStoreType = Symbol.for("DocScoreStore");
+export const DocScoreFormStoreType = Symbol.for("DocScoreFormStore");
+export const ReportsStoreType = Symbol.for("ReportsStore");
+export const AlertStoreType = Symbol.for("AlertStore");
+export const CompanyMigrationsType = Symbol.for("CompanyMigrationsType");
+export const AlphaStreamFilesStoreType = Symbol.for("AlphaStreamFilesStore");
+export const MonsterFilesStoreType = Symbol.for("AlphaStreamMonsterFilesStore");
+export const DealReportStoreType = Symbol.for("DealReportStoreType");
+export const CovenantsAdminStoreType = Symbol.for("CovenantsAdminStoreType");

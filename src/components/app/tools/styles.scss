@@ -1,0 +1,48 @@
+.app-tools {
+  display: flex;
+  flex: 0;
+  padding: 20px 0;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  &__container {
+    display: flex !important;
+    flex: 1;
+    flex-direction: column;
+  }
+
+  &__tool {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    height: 80px;
+    width: 275px;
+    margin: 20px;
+    color: #fff;
+    border: 1px solid #3d4d65;
+    background-color: #3d4d65;
+    border-radius: 4px;
+    font-size: 14px;
+
+    &:hover {
+      color: #000;
+      background-color: #e9fff8;
+      box-shadow: 0 0 30px 0 #e9fff8;
+      font-size: 16px;
+    }
+  }
+
+  &__footer {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 20px;
+
+    .version-info {
+      color: #3d4d65;
+    }
+  }
+}
+

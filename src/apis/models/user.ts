@@ -1,0 +1,31 @@
+export interface User {
+    acceptedExcelAddInPolicy?: boolean;
+    acceptedMarketing?: boolean;
+    acceptedTAndC?: boolean;
+    address1: string;
+    address2: string;
+    betaPopupKey: string;
+    city: string;
+    company: string;
+    country: string;
+    emailAddress: string;
+    exp: number;
+    firstName: string;
+    hasCompletedWizard?: boolean;
+    hasCompletedWizardDate?: boolean;
+    hasFundamentalsAuditEmail?: boolean;
+    iat: number;
+    isStaff: boolean;
+    lastName: string;
+    marketingAnsweredDateTime?: Date;
+    mustAcceptExcelAddInPolicy?: boolean;
+    mustAcknowledgeTranslationLegal?: boolean;
+    mustReAcceptMarketing?: boolean;
+    mustReAcceptTAndC?: boolean;
+    phoneNumber: string;
+    role: string;
+    state: string;
+    termsAcceptedDate: Date;
+    username: string;
+    zip: string;
+}

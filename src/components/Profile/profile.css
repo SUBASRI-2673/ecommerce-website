@@ -1,0 +1,22 @@
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 2rem;
+  min-height: calc(100vh - 70px);
+  width: 100%;
+  background-color: #f8f9fa; /* Debug: add background to see the container */
+  border: 2px solid red; /* Debug: add border to see boundaries */
+}
+
+.profile-container h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  padding: 1rem;
+  background-color: yellow; /* Debug: highlight the h2 */
+  border: 1px solid blue; /* Debug: see h2 boundaries */
+}
