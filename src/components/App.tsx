@@ -7,6 +7,7 @@ import { Toaster } from "react-hot-toast";
 import Home from "./Home/Home";
 import Navbar from "./NavBar/Navbar";
 import Login from "./Login/Login";
+import Register from "./Register/Register";
 import { AuthProvider } from "../contexts/AuthContext";
 import Homepage from "./User/Homepage/Homepage";
 import Profile from "./Profile/Profile";
@@ -26,6 +27,7 @@ function App() {
               <Routes>
                 <Route index element={<Home />} />
                 <Route path="/login" element={<Login />} />
+                <Route path="/register" element={<Register />} /> 
                 <Route path="/homepage" element={<Homepage />} />
                 <Route path="/profile" element={<Profile />} />
                 <Route path="/account" element={<Account />} />

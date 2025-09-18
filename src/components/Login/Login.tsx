@@ -3,15 +3,15 @@ import "./login.css";
 import { useAuth } from "../../contexts/AuthContext";
 import { useNavigate } from "react-router-dom";
 import googleLogo from "../../images/google.png";
-import facebookLogo from "../../images/facebook.png";
-
+import OIP from "../../images/OIP.jpg";
+import { LoginSocialGoogle } from "reactjs-social-login";
 const Login = () => {
-  const [username, setUsername] = useState("");
-  const [password, setPassword] = useState("");
+  const [username, setUsername] = useState<string>("");
+  const [password, setPassword] = useState<string>("");
   const { login } = useAuth();
   const navigate = useNavigate();
 
-  const handleLogin = (e) => {
+  const handleLogin = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     login();
     navigate("/homepage");
@@ -19,6 +19,7 @@ const Login = () => {
 
   return (
     <div className="login-container">
+       <img src={OIP} alt="Login Banner" className="login-banner" />
       <h2>Login</h2>
       <form onSubmit={handleLogin}>
         <input
@@ -41,17 +42,27 @@ const Login = () => {
       <div className="social-login">
         <p>-------or continue with-------</p>
         <div className="social-buttons">
-          <button className="google-btn">
-            <img src={googleLogo} alt="Google" />
-            Continue with Google
-          </button>
-          <button className="facebook-btn">
-            <img src={facebookLogo} alt="Facebook" />
-            Continue with Facebook
-          </button>
+          <LoginSocialGoogle
+            client_id="938210248249-c319lva8rqveutk3v2gkannub5phcg6b.apps.googleusercontent.com"
+            access_type="offline"
+            onResolve={({ provider, data }) => {
+              console.log("Google login success:", provider, data);
+              login();
+              navigate("/homepage");
+            }}
+            onReject={(err) => {
+              console.error("Google login failed:", err);
+            }}
+          >
+            <button type="button" className="google-btn">
+              <img src={googleLogo} alt="Google" />
+              Continue with Google
+            </button>
+          </LoginSocialGoogle>
         </div>
       </div>
     </div>
   );
 };
+
 export default Login;
